@@ -1,0 +1,223 @@
+{
+  "judul": "Kenapa Tukang Es Puter Menabur Garam ke Esnya?",
+  "slug": "es-puter-garam",
+  "ukuran": [1080, 1920],
+  "fps": 30,
+  "jeda": 0.3,
+  "subtitle": { "y": 0.8, "ukuran": 92, "kata_per_potong": 2 },
+  "musik": { "file": "musik/latar.mp3", "volume": 0.12 },
+  "karakter": {
+    "darto": { "kulit": "#b97a4e", "rambut": "uban", "topi": "caping", "kumis": true, "baju": "#7fa8d6", "celemek": "#f3efe6" },
+    "bima":  { "kulit": "#c8875a", "rambut": "pendek", "baju": "#e8664a", "idcard": true },
+    "sari":  { "kulit": "#d49466", "rambut": "poni", "kacamata": true, "baju": "#ffffff", "kantong": false },
+    "dodi":  { "kulit": "#b4744a", "rambut": "pendek", "baju": "#ffffff", "kantong": false }
+  },
+  "adegan": [
+    {
+      "id": "s01",
+      "narasi": "Setiap pagi, *Pak Darto* menabur garam ke ember es puternya.",
+      "latar": "sekolah",
+      "judul_layar": "KENAPA ESNYA\nDIKASIH GARAM?",
+      "kamera": { "zoom": [1.0, 1.12], "fy": [0.62, 0.66] },
+      "elemen": [
+        { "tipe": "karakter", "id": "darto", "ekspresi": "senyum", "x": 0.5, "y": 0.86, "skala": 0.95 },
+        { "tipe": "prop", "nama": "ember", "x": 0.5, "y": 1.02, "skala": 0.85, "garam": [0, 1] },
+        { "tipe": "efek", "nama": "tabur", "x": 0.5, "y": 0.62, "lebar": 380, "tinggi": 280 }
+      ]
+    },
+    {
+      "id": "s02",
+      "narasi": "Segenggam demi segenggam, langsung ke atas batu es.",
+      "latar": "dekat",
+      "kamera": { "zoom": [1.25, 1.4], "fy": 0.55 },
+      "elemen": [
+        { "tipe": "prop", "nama": "ember", "x": 0.5, "y": 0.8, "skala": 1.3, "garam": [0.2, 1], "putar": 0.6 },
+        { "tipe": "efek", "nama": "tabur", "x": 0.42, "y": 0.28, "lebar": 280, "tinggi": 330 },
+        { "tipe": "efek", "nama": "uap", "x": 0.5, "y": 0.46, "lebar": 600 }
+      ]
+    },
+    {
+      "id": "s03",
+      "narasi": "Anak-anak punya teori sendiri.",
+      "latar": "sekolah",
+      "elemen": [
+        { "tipe": "karakter", "id": "sari", "ekspresi": "heran", "x": 0.33, "y": 1.05, "skala": 0.9, "masuk": "bawah" },
+        { "tipe": "karakter", "id": "dodi", "ekspresi": "mikir", "pose": "dagu", "x": 0.72, "y": 1.08, "skala": 0.9, "masuk": "bawah", "hadap": -1 }
+      ]
+    },
+    {
+      "id": "s04",
+      "narasi": "Kata *Sari*, garamnya biar esnya nggak dicolong.",
+      "latar": "sekolah",
+      "kamera": { "zoom": 1.15, "fx": 0.45, "fy": 0.62 },
+      "elemen": [
+        { "tipe": "karakter", "id": "sari", "ekspresi": "yakin", "pose": "tunjuk", "x": 0.45, "y": 1.02, "skala": 1.0, "bicara": true }
+      ]
+    },
+    {
+      "id": "s05",
+      "narasi": "Kata *Dodi*, biar setan siang kabur.",
+      "latar": "sekolah",
+      "kamera": { "zoom": 1.15, "fx": 0.55, "fy": 0.62, "goyang": 0.3 },
+      "elemen": [
+        { "tipe": "karakter", "id": "dodi", "ekspresi": "kaget", "pose": "angkat", "x": 0.55, "y": 1.02, "skala": 1.0, "bicara": true },
+        { "tipe": "prop", "nama": "seru", "x": 0.85, "y": 0.42, "ukuran": 300, "masuk": "pop" }
+      ]
+    },
+    {
+      "id": "s06",
+      "narasi": "Lalu datang *Bima*, pedagang es dari kota.",
+      "latar": { "nama": "sekolah", "pagar": false },
+      "transisi": "putih",
+      "elemen": [
+        { "tipe": "prop", "nama": "gerobak", "x": [1.4, 0.68], "y": 0.98, "skala": 0.8, "durasi_gerak": 1.4 },
+        { "tipe": "karakter", "id": "bima", "ekspresi": "sombong", "pose": "pinggang", "x": [-0.3, 0.27], "y": 1.0, "skala": 0.85, "durasi_gerak": 1.2 }
+      ]
+    },
+    {
+      "id": "s07",
+      "narasi": "Ia buka hitungan di ponselnya. Es batu, adonan, dan garam.",
+      "latar": "dekat",
+      "kamera": { "zoom": [1.0, 1.1] },
+      "elemen": [
+        { "tipe": "prop", "nama": "ponsel", "x": 0.5, "y": 0.42, "skala": 1.5, "judul": "PENGELUARAN", "baris": ["Es batu|40.000", "Santan+gula|65.000", "Garam|15.000"], "sorot": 2, "masuk": "bawah" }
+      ]
+    },
+    {
+      "id": "s08",
+      "narasi": "\"Garam buat apa, Pak? *Rugi!*\"",
+      "latar": "sekolah",
+      "kamera": { "zoom": 1.2, "fx": 0.5, "fy": 0.6 },
+      "elemen": [
+        { "tipe": "karakter", "id": "bima", "ekspresi": "sombong", "pose": "pegang-hp", "x": 0.5, "y": 1.02, "skala": 1.0, "bicara": true }
+      ]
+    },
+    {
+      "id": "s09",
+      "narasi": "*Pak Darto* cuma tersenyum, lalu terus memutar tabungnya.",
+      "latar": "sekolah",
+      "elemen": [
+        { "tipe": "karakter", "id": "darto", "ekspresi": "senyum", "pose": "putar", "x": 0.5, "y": 0.86, "skala": 0.95 },
+        { "tipe": "prop", "nama": "ember", "x": 0.5, "y": 1.02, "skala": 0.85, "garam": 1, "air": 0.6, "putar": 1.1 }
+      ]
+    },
+    {
+      "id": "s10",
+      "narasi": "Besoknya, *Bima* jualan tanpa garam sedikit pun.",
+      "latar": { "nama": "sekolah", "pagar": false },
+      "elemen": [
+        { "tipe": "prop", "nama": "ember-garam", "x": 0.2, "y": 0.95, "skala": 1.0, "opasitas": [1, 0.25] },
+        { "tipe": "prop", "nama": "panah", "x": 0.2, "y": 0.68, "skala": 0.7, "sudut": 90, "masuk": "pop" },
+        { "tipe": "karakter", "id": "bima", "ekspresi": "yakin", "x": 0.62, "y": 1.0, "skala": 0.9 }
+      ]
+    },
+    {
+      "id": "s11",
+      "narasi": "Batu esnya tetap utuh dan dingin.",
+      "latar": "dekat",
+      "kamera": { "zoom": [1.25, 1.35], "fy": 0.55 },
+      "elemen": [
+        { "tipe": "prop", "nama": "ember", "x": 0.5, "y": 0.8, "skala": 1.3, "es": 18, "putar": 0.8 }
+      ]
+    },
+    {
+      "id": "s12",
+      "narasi": "Tapi setelah setengah jam diputar, adonannya masih encer seperti susu.",
+      "latar": "dekat",
+      "elemen": [
+        { "tipe": "prop", "nama": "adonan", "x": 0.5, "y": 0.45, "skala": 1.1, "beku": 0 },
+        { "tipe": "prop", "nama": "jam", "x": 0.78, "y": 0.8, "skala": 0.55, "kecepatan": 1.2, "masuk": "pop" }
+      ]
+    },
+    {
+      "id": "s13",
+      "narasi": "Puluhan anak sudah antre, dan lengannya mulai pegal.",
+      "latar": "sekolah",
+      "kamera": { "goyang": 0.4 },
+      "elemen": [
+        { "tipe": "karakter", "id": "sari", "ekspresi": "sedih", "x": 0.18, "y": 1.12, "skala": 0.7 },
+        { "tipe": "karakter", "id": "dodi", "ekspresi": "marah", "x": 0.85, "y": 1.12, "skala": 0.7, "hadap": -1 },
+        { "tipe": "karakter", "id": "bima", "ekspresi": "pegal", "pose": "putar", "x": 0.5, "y": 1.0, "skala": 0.9 }
+      ]
+    },
+    {
+      "id": "s14",
+      "narasi": "Diam-diam ia ambil satu cangkir garam dari *Pak Darto*, lalu menaburnya.",
+      "latar": "dekat",
+      "kamera": { "zoom": [1.2, 1.3], "fy": 0.55 },
+      "elemen": [
+        { "tipe": "prop", "nama": "ember", "x": 0.5, "y": 0.8, "skala": 1.3, "garam": [0, 1], "air": [0, 0.7], "putar": 1 },
+        { "tipe": "efek", "nama": "tabur", "x": 0.45, "y": 0.26, "lebar": 320, "tinggi": 360 }
+      ]
+    },
+    {
+      "id": "s15",
+      "narasi": "Sepuluh menit kemudian, adonan mulai membeku di dinding tabung.",
+      "latar": "dekat",
+      "elemen": [
+        { "tipe": "prop", "nama": "adonan", "x": 0.5, "y": 0.45, "skala": 1.1, "beku": [0, 1] },
+        { "tipe": "prop", "nama": "jam", "x": 0.78, "y": 0.8, "skala": 0.55, "kecepatan": 1.2 },
+        { "tipe": "efek", "nama": "kilau", "x": 0.5, "y": 0.45, "lebar": 650, "mulai": 1.5 }
+      ]
+    },
+    {
+      "id": "s16",
+      "narasi": "Rahasianya: garam membuat es *lebih cepat mencair*.",
+      "latar": "sains",
+      "elemen": [
+        { "tipe": "prop", "nama": "es-batu", "x": 0.5, "y": 0.42, "ukuran": 380 },
+        { "tipe": "efek", "nama": "tabur", "x": 0.5, "y": 0.18, "lebar": 300, "tinggi": 300 },
+        { "tipe": "efek", "nama": "tetes", "x": 0.5, "y": 0.52, "lebar": 300, "mulai": 0.8 }
+      ]
+    },
+    {
+      "id": "s17",
+      "narasi": "Untuk mencair, es menyedot panas dari sekitarnya, termasuk dari tabung adonan.",
+      "latar": "sains",
+      "elemen": [
+        { "tipe": "prop", "nama": "ember", "x": 0.5, "y": 0.86, "skala": 1.1, "garam": 1, "air": 0.8, "beku": [0, 0.8] },
+        { "tipe": "prop", "nama": "panah", "x": 0.5, "y": 0.3, "sudut": 90, "skala": 0.8, "masuk": "pop", "warna": "#7cc6ea" },
+        { "tipe": "efek", "nama": "uap", "x": 0.5, "y": 0.42, "lebar": 500 }
+      ]
+    },
+    {
+      "id": "s18",
+      "narasi": "Air es biasa cuma nol derajat. Air es bergaram bisa turun sampai minus sepuluh derajat atau lebih.",
+      "latar": "sains",
+      "elemen": [
+        { "tipe": "prop", "nama": "termometer", "x": 0.38, "y": 0.47, "skala": 1.0, "nilai": [0, -12], "mulai": 0 },
+        { "tipe": "efek", "nama": "salju", "mulai": 2.5 }
+      ]
+    },
+    {
+      "id": "s19",
+      "narasi": "Cukup dingin untuk membekukan santan dan gula jadi es puter.",
+      "latar": "dekat",
+      "kamera": { "zoom": [1.0, 1.15] },
+      "elemen": [
+        { "tipe": "prop", "nama": "adonan", "x": 0.5, "y": 0.45, "skala": 1.1, "beku": 1, "sendok": true },
+        { "tipe": "efek", "nama": "kilau", "x": 0.5, "y": 0.45, "lebar": 700 }
+      ]
+    },
+    {
+      "id": "s20",
+      "narasi": "Jadi bukan buat ngusir setan, *Dodi*.",
+      "latar": "sekolah",
+      "kamera": { "zoom": 1.15, "fx": 0.5, "fy": 0.62 },
+      "elemen": [
+        { "tipe": "karakter", "id": "dodi", "ekspresi": "kaget", "x": 0.5, "y": 1.02, "skala": 1.0 },
+        { "tipe": "prop", "nama": "tanya", "x": 0.82, "y": 0.42, "ukuran": 300, "masuk": "pop" }
+      ]
+    },
+    {
+      "id": "s21",
+      "narasi": "Dan sejak hari itu, *Bima* selalu bawa dua ember. Satu buat es, satu buat garam.",
+      "latar": { "nama": "sekolah", "pagar": false },
+      "elemen": [
+        { "tipe": "karakter", "id": "bima", "ekspresi": "senang", "pose": "lambai", "x": 0.5, "y": 1.0, "skala": 0.9 },
+        { "tipe": "prop", "nama": "ember-garam", "x": 0.83, "y": 0.97, "skala": 1.1, "masuk": "pop", "mulai": 1.8 },
+        { "tipe": "prop", "nama": "kotak", "x": 0.16, "y": 0.97, "skala": 0.9, "tulisan": "ES", "masuk": "pop", "mulai": 1.0 }
+      ]
+    }
+  ]
+}

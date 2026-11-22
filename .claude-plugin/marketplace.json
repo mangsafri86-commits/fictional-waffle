@@ -1,0 +1,14 @@
+{
+  "name": "konten-animasi-market",
+  "description": "Plugin pembuat konten animasi edukasi berbahasa Indonesia.",
+  "owner": {
+    "name": "Kreator"
+  },
+  "plugins": [
+    {
+      "name": "konten-animasi",
+      "source": "./",
+      "description": "Ide, naskah viral, storyboard, dan render video animasi edukasi dengan suara kamu sendiri."
+    }
+  ]
+}
