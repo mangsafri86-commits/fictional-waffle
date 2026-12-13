@@ -1,0 +1,697 @@
+{
+  "judul": "أربعة جواهر — Empat Permata dalam Diri Manusia",
+  "slug": "arbaa-jawahir",
+  "sumber": "Nashaihul Ibad (Syekh Muhammad Nawawi al-Jawi al-Bantani), bab maqalah empat perkara; dikutip tanpa sanad",
+  "ukuran": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "jeda": 0.6,
+  "tanda_air": "",
+  "musik": {
+    "file": "musik/latar.mp3",
+    "volume": 0.2,
+    "fade_akhir": 3
+  },
+  "suara": {
+    "voice_id": "R6nda3uM038xEEKi7GFl",
+    "model": "eleven_multilingual_v2",
+    "pengaturan": {
+      "stability": 0.55,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "speed": 0.9
+    }
+  },
+  "adegan": [
+    {
+      "id": "s01",
+      "latar": "malam",
+      "debu": true,
+      "durasi_min": 4.2,
+      "narasi": "جاءَ في كتابِ نصائحِ العِبادِ للشيخِ محمدٍ نوويٍّ الجاويِّ",
+      "kamera": {
+        "zoom": [
+          1,
+          1.04
+        ]
+      },
+      "elemen": [
+        {
+          "tipe": "teks",
+          "isi": "جاء في كتاب *نصائح العباد*",
+          "y": 500,
+          "ukuran": 74,
+          "dari_kata": 0
+        },
+        {
+          "tipe": "teks",
+          "isi": "للشيخ محمد نووي الجاوي",
+          "y": 620,
+          "ukuran": 46,
+          "berat": 300,
+          "warna": "redup",
+          "dari_kata": 5
+        },
+        {
+          "tipe": "kitab",
+          "x": 540,
+          "y": 1180,
+          "skala": 1.15,
+          "buka_mulai": 0.3
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "latar": "malam",
+      "debu": true,
+      "transisi": "pudar",
+      "jeda": 0.9,
+      "narasi": "أربعةُ جَواهِرَ في جِسْمِ ابنِ آدَمَ،",
+      "sfx": [
+        {
+          "file": "sfx/nyala.wav",
+          "t": "k1",
+          "volume": 0.3
+        }
+      ],
+      "elemen": [
+        {
+          "tipe": "teks",
+          "isi": "أربعة *جواهر*",
+          "y": 470,
+          "ukuran": 124,
+          "dari_kata": 0
+        },
+        {
+          "tipe": "teks",
+          "isi": "في جسم ابن آدم",
+          "y": 610,
+          "ukuran": 70,
+          "berat": 300,
+          "dari_kata": 2
+        },
+        {
+          "tipe": "permata",
+          "x": 795,
+          "y": 930,
+          "skala": 0.75,
+          "warna": "#5aa9e6",
+          "mulai": "k1",
+          "masuk": "naik"
+        },
+        {
+          "tipe": "permata",
+          "x": 625,
+          "y": 860,
+          "skala": 0.75,
+          "warna": "#3fb37f",
+          "mulai": "k1+0.2",
+          "masuk": "naik"
+        },
+        {
+          "tipe": "permata",
+          "x": 455,
+          "y": 860,
+          "skala": 0.75,
+          "warna": "#e58fb0",
+          "mulai": "k1+0.4",
+          "masuk": "naik"
+        },
+        {
+          "tipe": "permata",
+          "x": 285,
+          "y": 930,
+          "skala": 0.75,
+          "warna": "#f0a93b",
+          "mulai": "k1+0.6",
+          "masuk": "naik"
+        },
+        {
+          "tipe": "garis",
+          "y": 1400
+        },
+        {
+          "tipe": "tokoh",
+          "x": 540,
+          "y": 1400,
+          "pose": "berdiri",
+          "pose_ke": "angkat",
+          "pose_mulai": "k1",
+          "pose_durasi": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "latar": "malam",
+      "debu": true,
+      "jeda": 0.9,
+      "narasi": "يُزيلُها أربعةُ أشياءَ:",
+      "elemen": [
+        {
+          "tipe": "teks",
+          "isi": "يزيلها ~أربعة أشياء~",
+          "y": 470,
+          "ukuran": 112
+        },
+        {
+          "tipe": "permata",
+          "x": 795,
+          "y": 930,
+          "skala": 0.75,
+          "warna": "#5aa9e6"
+        },
+        {
+          "tipe": "permata",
+          "x": 625,
+          "y": 860,
+          "skala": 0.75,
+          "warna": "#3fb37f"
+        },
+        {
+          "tipe": "permata",
+          "x": 455,
+          "y": 860,
+          "skala": 0.75,
+          "warna": "#e58fb0"
+        },
+        {
+          "tipe": "permata",
+          "x": 285,
+          "y": 930,
+          "skala": 0.75,
+          "warna": "#f0a93b"
+        },
+        {
+          "tipe": "bola",
+          "r": 34,
+          "anim": {
+            "x": [
+              1180,
+              940,
+              "k1",
+              1.4,
+              "keluar"
+            ],
+            "y": [
+              760,
+              820,
+              "k1",
+              1.4,
+              "keluar"
+            ]
+          }
+        },
+        {
+          "tipe": "bola",
+          "r": 34,
+          "anim": {
+            "x": [
+              820,
+              700,
+              "k1+0.2",
+              1.4,
+              "keluar"
+            ],
+            "y": [
+              560,
+              700,
+              "k1+0.2",
+              1.4,
+              "keluar"
+            ]
+          }
+        },
+        {
+          "tipe": "bola",
+          "r": 34,
+          "anim": {
+            "x": [
+              260,
+              380,
+              "k1+0.4",
+              1.4,
+              "keluar"
+            ],
+            "y": [
+              560,
+              700,
+              "k1+0.4",
+              1.4,
+              "keluar"
+            ]
+          }
+        },
+        {
+          "tipe": "bola",
+          "r": 34,
+          "anim": {
+            "x": [
+              -100,
+              140,
+              "k1+0.6",
+              1.4,
+              "keluar"
+            ],
+            "y": [
+              760,
+              820,
+              "k1+0.6",
+              1.4,
+              "keluar"
+            ]
+          }
+        },
+        {
+          "tipe": "garis",
+          "y": 1400
+        },
+        {
+          "tipe": "tokoh",
+          "x": 540,
+          "y": 1400,
+          "pose": "angkat",
+          "pose_ke": "takut",
+          "pose_mulai": "k1",
+          "getar": 1.2
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "latar": "malam",
+      "debu": true,
+      "transisi": "geser",
+      "jeda": 1.1,
+      "narasi": "الغَضَبُ يُزيلُ العَقْلَ،",
+      "sfx": [
+        {
+          "file": "sfx/pecah.wav",
+          "t": "k2",
+          "volume": 0.55
+        }
+      ],
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 1,
+          "dari": 4
+        },
+        {
+          "tipe": "teks",
+          "isi": "_الغضب_ يزيل *العقل*",
+          "y": 470,
+          "ukuran": 112
+        },
+        {
+          "tipe": "permata",
+          "x": 540,
+          "y": 770,
+          "skala": 1.35,
+          "warna": "#5aa9e6",
+          "pecah_mulai": "k2"
+        },
+        {
+          "tipe": "garis",
+          "y": 1340
+        },
+        {
+          "tipe": "tokoh",
+          "x": 540,
+          "y": 1340,
+          "pose": "marah",
+          "marah": true,
+          "getar": 2.2,
+          "warna": "merah"
+        },
+        {
+          "tipe": "deret_permata",
+          "y": 1490,
+          "hilang": 0,
+          "hilang_baru": "k2",
+          "label": [
+            "العقل",
+            "الدين",
+            "الحياء",
+            "العمل"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "latar": "malam",
+      "debu": true,
+      "transisi": "geser",
+      "jeda": 1.1,
+      "narasi": "والحَسَدُ يُزيلُ الدِّينَ،",
+      "sfx": [
+        {
+          "file": "sfx/pecah.wav",
+          "t": "k2",
+          "volume": 0.55
+        }
+      ],
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 2,
+          "dari": 4
+        },
+        {
+          "tipe": "teks",
+          "isi": "_والحسد_ يزيل *الدين*",
+          "y": 470,
+          "ukuran": 112
+        },
+        {
+          "tipe": "permata",
+          "x": 540,
+          "y": 770,
+          "skala": 1.35,
+          "warna": "#3fb37f",
+          "pecah_mulai": "k2"
+        },
+        {
+          "tipe": "garis",
+          "y": 1340
+        },
+        {
+          "tipe": "tokoh",
+          "x": 330,
+          "y": 1340,
+          "arah": 1,
+          "pose": "tunduk",
+          "getar": 1.2,
+          "warna": "merah",
+          "skala": 0.9
+        },
+        {
+          "tipe": "tokoh",
+          "x": 770,
+          "y": 1340,
+          "arah": -1,
+          "pose": "angkat",
+          "skala": 0.9,
+          "lentera": {
+            "nyala": 1
+          }
+        },
+        {
+          "tipe": "deret_permata",
+          "y": 1490,
+          "hilang": 1,
+          "hilang_baru": "k2",
+          "label": [
+            "العقل",
+            "الدين",
+            "الحياء",
+            "العمل"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "latar": "malam",
+      "debu": true,
+      "transisi": "geser",
+      "jeda": 1.1,
+      "narasi": "والطَّمَعُ يُزيلُ الحَياءَ،",
+      "sfx": [
+        {
+          "file": "sfx/pecah.wav",
+          "t": "k2",
+          "volume": 0.55
+        }
+      ],
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 3,
+          "dari": 4
+        },
+        {
+          "tipe": "teks",
+          "isi": "_والطمع_ يزيل *الحياء*",
+          "y": 470,
+          "ukuran": 112
+        },
+        {
+          "tipe": "permata",
+          "x": 540,
+          "y": 740,
+          "skala": 1.2,
+          "warna": "#e58fb0",
+          "pecah_mulai": "k2"
+        },
+        {
+          "tipe": "koin",
+          "x": 540,
+          "y": 1000,
+          "jumlah": 12
+        },
+        {
+          "tipe": "garis",
+          "y": 1340
+        },
+        {
+          "tipe": "tokoh",
+          "x": 540,
+          "y": 1340,
+          "pose": "raih",
+          "warna": "merah"
+        },
+        {
+          "tipe": "deret_permata",
+          "y": 1490,
+          "hilang": 2,
+          "hilang_baru": "k2",
+          "label": [
+            "العقل",
+            "الدين",
+            "الحياء",
+            "العمل"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "latar": "malam",
+      "debu": true,
+      "transisi": "geser",
+      "jeda": 1.2,
+      "narasi": "والغِيبَةُ تُزيلُ العَمَلَ الصّالِحَ.",
+      "sfx": [
+        {
+          "file": "sfx/pecah.wav",
+          "t": "k2+0.3",
+          "volume": 0.55
+        }
+      ],
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 4,
+          "dari": 4
+        },
+        {
+          "tipe": "teks",
+          "isi": "_والغيبة_ تزيل\n*العمل الصالح*",
+          "y": 510,
+          "ukuran": 104
+        },
+        {
+          "tipe": "permata",
+          "x": 540,
+          "y": 800,
+          "skala": 1.2,
+          "warna": "#f0a93b",
+          "pecah_mulai": "k2+0.3"
+        },
+        {
+          "tipe": "garis",
+          "y": 1340
+        },
+        {
+          "tipe": "tokoh",
+          "x": 300,
+          "y": 1340,
+          "arah": 1,
+          "pose": "bisik",
+          "warna": "merah",
+          "skala": 0.88
+        },
+        {
+          "tipe": "tokoh",
+          "x": 440,
+          "y": 1340,
+          "arah": -1,
+          "pose": "dengar",
+          "skala": 0.88
+        },
+        {
+          "tipe": "tokoh",
+          "x": 850,
+          "y": 1340,
+          "arah": -1,
+          "pose": "berdiri",
+          "skala": 0.88,
+          "alfa": 0.3
+        },
+        {
+          "tipe": "deret_permata",
+          "y": 1490,
+          "hilang": 3,
+          "hilang_baru": "k2+0.3",
+          "label": [
+            "العقل",
+            "الدين",
+            "الحياء",
+            "العمل"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "latar": "malam",
+      "debu": true,
+      "durasi": 5.0,
+      "transisi": "pudar",
+      "narasi": "",
+      "elemen": [
+        {
+          "tipe": "teks",
+          "isi": "أربعة جواهر… *وأربعة لصوص*",
+          "y": 460,
+          "ukuran": 64,
+          "kata": false,
+          "mulai": 0.3,
+          "jeda_kata": 0.1
+        },
+        {
+          "tipe": "daftar",
+          "y": 720,
+          "jarak": 175,
+          "ukuran": 58,
+          "mulai": 0.8,
+          "jeda": 0.4,
+          "ikon": "permata",
+          "warna_ikon": [
+            "#5aa9e6",
+            "#3fb37f",
+            "#e58fb0",
+            "#f0a93b"
+          ],
+          "baris": [
+            [
+              "الغضب",
+              "العقل"
+            ],
+            [
+              "الحسد",
+              "الدين"
+            ],
+            [
+              "الطمع",
+              "الحياء"
+            ],
+            [
+              "الغيبة",
+              "العمل الصالح"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "latar": "malam",
+      "latar_ke": "malam2",
+      "latar_waktu": [
+        0,
+        1
+      ],
+      "debu": true,
+      "jeda": 2.4,
+      "transisi": "pudar",
+      "narasi": "فاحْرُسْ جَواهِرَكَ الأربعةَ.",
+      "sfx": [
+        {
+          "file": "sfx/nyala.wav",
+          "t": "k1",
+          "volume": 0.45
+        }
+      ],
+      "elemen": [
+        {
+          "tipe": "teks",
+          "isi": "فاحرس *جواهرك* الأربعة",
+          "y": 470,
+          "ukuran": 92
+        },
+        {
+          "tipe": "permata",
+          "x": 795,
+          "y": 930,
+          "skala": 0.75,
+          "warna": "#5aa9e6",
+          "mulai": "k1",
+          "masuk": "naik"
+        },
+        {
+          "tipe": "permata",
+          "x": 625,
+          "y": 860,
+          "skala": 0.75,
+          "warna": "#3fb37f",
+          "mulai": "k1+0.15",
+          "masuk": "naik"
+        },
+        {
+          "tipe": "permata",
+          "x": 455,
+          "y": 860,
+          "skala": 0.75,
+          "warna": "#e58fb0",
+          "mulai": "k1+0.3",
+          "masuk": "naik"
+        },
+        {
+          "tipe": "permata",
+          "x": 285,
+          "y": 930,
+          "skala": 0.75,
+          "warna": "#f0a93b",
+          "mulai": "k1+0.45",
+          "masuk": "naik"
+        },
+        {
+          "tipe": "garis",
+          "y": 1400
+        },
+        {
+          "tipe": "tokoh",
+          "x": 540,
+          "y": 1400,
+          "pose": "berdoa"
+        },
+        {
+          "tipe": "teks",
+          "isi": "أيّها تخاف عليه أكثر؟ اكتب في التعليقات",
+          "y": 1530,
+          "ukuran": 40,
+          "berat": 300,
+          "kata": false,
+          "mulai": "u",
+          "warna": "redup"
+        }
+      ]
+    }
+  ]
+}
