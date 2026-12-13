@@ -1,0 +1,775 @@
+{
+  "judul": "الظلمات خمس — Lima Kegelapan & Lima Pelita",
+  "slug": "zulumat-khams",
+  "sumber": "Nashaihul Ibad (Syekh Nawawi al-Bantani), bab maqalah lima perkara — diriwayatkan dari Abu Bakar ash-Shiddiq",
+  "ukuran": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "jeda": 0.55,
+  "tanda_air": "",
+  "suara": {
+    "voice_id": "G1HOkzin3NMwRHSq60UI",
+    "model": "eleven_multilingual_v2",
+    "pengaturan": {
+      "stability": 0.55,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "speed": 0.9
+    }
+  },
+  "adegan": [
+    {
+      "id": "s01",
+      "latar": "malam",
+      "debu": true,
+      "durasi_min": 3.2,
+      "narasi": "رُوِيَ عن أبي بكرٍ الصِّدِّيقِ رضي اللهُ عنه",
+      "kamera": {
+        "zoom": [
+          1,
+          1.04
+        ]
+      },
+      "elemen": [
+        {
+          "tipe": "teks",
+          "isi": "نصائح العباد",
+          "y": 250,
+          "ukuran": 38,
+          "berat": 300,
+          "warna": "redup",
+          "kata": false
+        },
+        {
+          "tipe": "teks",
+          "isi": "روي عن أبي بكر *الصديق*",
+          "y": 540,
+          "ukuran": 80,
+          "dari_kata": 0
+        },
+        {
+          "tipe": "teks",
+          "isi": "رضي الله عنه",
+          "y": 660,
+          "ukuran": 46,
+          "berat": 300,
+          "warna": "redup",
+          "dari_kata": 5
+        },
+        {
+          "tipe": "garis",
+          "y": 1250
+        },
+        {
+          "tipe": "tokoh",
+          "x": 540,
+          "y": 1250,
+          "pose": "tunduk",
+          "lentera": {
+            "nyala": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "latar": "malam",
+      "debu": true,
+      "transisi": "pudar",
+      "narasi": "الظُّلُماتُ خَمْسٌ، والسُّرُجُ لها خَمْسٌ.",
+      "elemen": [
+        {
+          "tipe": "teks",
+          "isi": "الظلمات ~خمس~",
+          "y": 520,
+          "ukuran": 112,
+          "dari_kata": 0
+        },
+        {
+          "tipe": "teks",
+          "isi": "والسرج لها *خمس*",
+          "y": 690,
+          "ukuran": 112,
+          "dari_kata": 2
+        },
+        {
+          "tipe": "deret_lentera",
+          "y": 960,
+          "skala": 0.66,
+          "jarak": 170,
+          "nyala": 0,
+          "mulai": "k2",
+          "masuk": "naik"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "sfx/nyala.wav",
+          "t": "k2",
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "latar": "malam",
+      "debu": true,
+      "transisi": "geser",
+      "narasi": "حُبُّ الدُّنيا ظُلْمَةٌ،",
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 1
+        },
+        {
+          "tipe": "teks",
+          "isi": "حب الدنيا ~ظلمة~",
+          "y": 500,
+          "ukuran": 104
+        },
+        {
+          "tipe": "koin",
+          "x": 540,
+          "y": 770,
+          "jumlah": 9
+        },
+        {
+          "tipe": "garis",
+          "y": 1250
+        },
+        {
+          "tipe": "lentera",
+          "x": 760,
+          "y": 1146,
+          "skala": 0.72,
+          "nyala": 0,
+          "ayun": 0
+        },
+        {
+          "tipe": "tokoh",
+          "x": 540,
+          "y": 1250,
+          "pose": "raih"
+        },
+        {
+          "tipe": "deret_lentera",
+          "y": 1440,
+          "nyala": 0,
+          "sorot": 1
+        }
+      ],
+      "jeda": 1.0
+    },
+    {
+      "id": "s04",
+      "latar": "malam",
+      "debu": true,
+      "jeda": 1.1,
+      "narasi": "والسِّراجُ لهُ التَّقْوى.",
+      "elemen": [
+        {
+          "tipe": "cahaya",
+          "x": 540,
+          "y": 1050,
+          "r": 760,
+          "nyala_mulai": "k2",
+          "nyala": 0.55
+        },
+        {
+          "tipe": "penghitung",
+          "n": 1
+        },
+        {
+          "tipe": "teks",
+          "isi": "والسراج له *التقوى*",
+          "y": 500,
+          "ukuran": 104
+        },
+        {
+          "tipe": "koin",
+          "x": 540,
+          "y": 770,
+          "jumlah": 9,
+          "pergi_mulai": "k2",
+          "pergi_durasi": 1.4
+        },
+        {
+          "tipe": "garis",
+          "y": 1250
+        },
+        {
+          "tipe": "tokoh",
+          "x": 540,
+          "y": 1250,
+          "pose": "bawa",
+          "lentera": {
+            "nyala_mulai": "k2"
+          }
+        },
+        {
+          "tipe": "deret_lentera",
+          "y": 1440,
+          "nyala": 0,
+          "nyala_baru": "k2"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "sfx/nyala.wav",
+          "t": "k2",
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "latar": "malam",
+      "debu": true,
+      "transisi": "geser",
+      "narasi": "والذَّنْبُ ظُلْمَةٌ،",
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 2
+        },
+        {
+          "tipe": "teks",
+          "isi": "والذنب ~ظلمة~",
+          "y": 500,
+          "ukuran": 104
+        },
+        {
+          "tipe": "garis",
+          "y": 1250
+        },
+        {
+          "tipe": "tokoh",
+          "x": 560,
+          "y": 1250,
+          "pose": "pikul",
+          "getar": 1.5,
+          "beban": {
+            "r": 72
+          },
+          "lentera": {
+            "nyala": 0
+          }
+        },
+        {
+          "tipe": "deret_lentera",
+          "y": 1440,
+          "nyala": 1,
+          "sorot": 2
+        }
+      ],
+      "jeda": 1.0
+    },
+    {
+      "id": "s06",
+      "latar": "malam",
+      "debu": true,
+      "jeda": 1.2,
+      "narasi": "والسِّراجُ لهُ التَّوْبَةُ.",
+      "elemen": [
+        {
+          "tipe": "cahaya",
+          "x": 540,
+          "y": 1050,
+          "r": 760,
+          "nyala_mulai": "k2+0.3",
+          "nyala": 0.55
+        },
+        {
+          "tipe": "penghitung",
+          "n": 2
+        },
+        {
+          "tipe": "teks",
+          "isi": "والسراج له *التوبة*",
+          "y": 500,
+          "ukuran": 104
+        },
+        {
+          "tipe": "garis",
+          "y": 1250
+        },
+        {
+          "tipe": "tokoh",
+          "x": 560,
+          "y": 1250,
+          "pose": "pikul",
+          "pose_ke": "bawa",
+          "pose_mulai": "k2",
+          "pose_durasi": 0.7,
+          "beban": {
+            "r": 72,
+            "lepas": "k2"
+          },
+          "lentera": {
+            "nyala_mulai": "k2+0.3"
+          }
+        },
+        {
+          "tipe": "deret_lentera",
+          "y": 1440,
+          "nyala": 1,
+          "nyala_baru": "k2+0.3"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "sfx/nyala.wav",
+          "t": "k2+0.3",
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "latar": "malam",
+      "debu": true,
+      "transisi": "geser",
+      "narasi": "والقَبْرُ ظُلْمَةٌ،",
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 3
+        },
+        {
+          "tipe": "teks",
+          "isi": "والقبر ~ظلمة~",
+          "y": 500,
+          "ukuran": 104
+        },
+        {
+          "tipe": "kubur",
+          "x": 470,
+          "y": 1080,
+          "lebar": 440
+        },
+        {
+          "tipe": "tokoh",
+          "x": 850,
+          "y": 1080,
+          "pose": "tunduk",
+          "skala": 0.85,
+          "lentera": {
+            "nyala": 0
+          }
+        },
+        {
+          "tipe": "deret_lentera",
+          "y": 1500,
+          "nyala": 2,
+          "sorot": 3
+        }
+      ],
+      "jeda": 1.0
+    },
+    {
+      "id": "s08",
+      "latar": "malam",
+      "debu": true,
+      "jeda": 1.0,
+      "narasi": "والسِّراجُ لهُ لا إلهَ إلا اللهُ محمدٌ رسولُ اللهِ.",
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 3
+        },
+        {
+          "tipe": "teks",
+          "isi": "والسراج له",
+          "y": 440,
+          "ukuran": 92,
+          "dari_kata": 0
+        },
+        {
+          "tipe": "teks",
+          "isi": "*لا إله إلا الله*",
+          "y": 590,
+          "ukuran": 104,
+          "font": "Amiri",
+          "dari_kata": 2
+        },
+        {
+          "tipe": "teks",
+          "isi": "*محمد رسول الله*",
+          "y": 730,
+          "ukuran": 92,
+          "font": "Amiri",
+          "dari_kata": 6
+        },
+        {
+          "tipe": "kubur",
+          "x": 470,
+          "y": 1080,
+          "lebar": 440,
+          "terang_mulai": "k2"
+        },
+        {
+          "tipe": "lentera",
+          "x": 470,
+          "y": 1228,
+          "skala": 0.6,
+          "nyala_mulai": "k2",
+          "ayun": 0
+        },
+        {
+          "tipe": "tokoh",
+          "x": 850,
+          "y": 1080,
+          "pose": "tunduk",
+          "skala": 0.85,
+          "lentera": {
+            "nyala_mulai": "k2+0.4"
+          }
+        },
+        {
+          "tipe": "deret_lentera",
+          "y": 1500,
+          "nyala": 2,
+          "nyala_baru": "k2"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "sfx/nyala.wav",
+          "t": "k2",
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "latar": "malam",
+      "debu": true,
+      "transisi": "geser",
+      "narasi": "والآخِرَةُ ظُلْمَةٌ،",
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 4
+        },
+        {
+          "tipe": "teks",
+          "isi": "والآخرة ~ظلمة~",
+          "y": 500,
+          "ukuran": 104
+        },
+        {
+          "tipe": "garis",
+          "y": 1250
+        },
+        {
+          "tipe": "timbangan",
+          "x": 480,
+          "y": 1250,
+          "skala": 0.95,
+          "miring": -14,
+          "kiri": {
+            "n": 5,
+            "jenis": "buruk"
+          },
+          "kanan": {
+            "n": 0
+          }
+        },
+        {
+          "tipe": "tokoh",
+          "x": 880,
+          "y": 1250,
+          "pose": "tunduk",
+          "skala": 0.8,
+          "lentera": {
+            "nyala": 0
+          }
+        },
+        {
+          "tipe": "deret_lentera",
+          "y": 1440,
+          "nyala": 3,
+          "sorot": 4
+        }
+      ],
+      "jeda": 1.0
+    },
+    {
+      "id": "s10",
+      "latar": "malam",
+      "debu": true,
+      "jeda": 1.4,
+      "narasi": "والسِّراجُ لها العَمَلُ الصّالِحُ.",
+      "elemen": [
+        {
+          "tipe": "cahaya",
+          "x": 600,
+          "y": 1000,
+          "r": 760,
+          "nyala_mulai": "k2+0.6",
+          "nyala": 0.5
+        },
+        {
+          "tipe": "penghitung",
+          "n": 4
+        },
+        {
+          "tipe": "teks",
+          "isi": "والسراج لها\n*العمل الصالح*",
+          "y": 470,
+          "ukuran": 100
+        },
+        {
+          "tipe": "garis",
+          "y": 1250
+        },
+        {
+          "tipe": "timbangan",
+          "x": 480,
+          "y": 1250,
+          "skala": 0.95,
+          "miring": -14,
+          "anim": {
+            "miring": [
+              -14,
+              12,
+              "k2+0.5",
+              1.1,
+              "pegas"
+            ]
+          },
+          "kiri": {
+            "n": 5,
+            "jenis": "buruk"
+          },
+          "kanan": {
+            "n": 6,
+            "jenis": "baik",
+            "mulai": "k2",
+            "jeda": 0.12
+          }
+        },
+        {
+          "tipe": "tokoh",
+          "x": 880,
+          "y": 1250,
+          "pose": "tunduk",
+          "pose_ke": "bawa",
+          "pose_mulai": "k2+0.6",
+          "skala": 0.8,
+          "lentera": {
+            "nyala_mulai": "k2+0.9"
+          }
+        },
+        {
+          "tipe": "deret_lentera",
+          "y": 1440,
+          "nyala": 3,
+          "nyala_baru": "k2+0.9"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "sfx/nyala.wav",
+          "t": "k2+0.9",
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "latar": "malam",
+      "debu": true,
+      "transisi": "geser",
+      "narasi": "والصِّراطُ ظُلْمَةٌ،",
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 5
+        },
+        {
+          "tipe": "teks",
+          "isi": "والصراط ~ظلمة~",
+          "y": 500,
+          "ukuran": 104
+        },
+        {
+          "tipe": "jembatan",
+          "y": 1180,
+          "x1": 230,
+          "x2": 830
+        },
+        {
+          "tipe": "tokoh",
+          "x": 920,
+          "y": 1180,
+          "pose": "takut",
+          "skala": 0.8,
+          "getar": 2.2,
+          "arah": -1
+        },
+        {
+          "tipe": "deret_lentera",
+          "y": 1500,
+          "nyala": 4,
+          "sorot": 5
+        }
+      ],
+      "jeda": 1.0
+    },
+    {
+      "id": "s12",
+      "latar": "malam",
+      "debu": true,
+      "durasi_min": 4.6,
+      "narasi": "والسِّراجُ لهُ اليَقينُ.",
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 5
+        },
+        {
+          "tipe": "teks",
+          "isi": "والسراج له *اليقين*",
+          "y": 500,
+          "ukuran": 104
+        },
+        {
+          "tipe": "jembatan",
+          "y": 1180,
+          "x1": 230,
+          "x2": 830,
+          "terang_mulai": "k2"
+        },
+        {
+          "tipe": "tokoh",
+          "x": 920,
+          "y": 1180,
+          "pose": "bawa",
+          "skala": 0.8,
+          "jalan": 6.5,
+          "anim": {
+            "x": [
+              920,
+              110,
+              "k2+0.3",
+              3.4,
+              "linear"
+            ]
+          },
+          "lentera": {
+            "nyala_mulai": "k2"
+          }
+        },
+        {
+          "tipe": "deret_lentera",
+          "y": 1500,
+          "nyala": 4,
+          "nyala_baru": "k2"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "sfx/nyala.wav",
+          "t": "k2",
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "latar": "malam",
+      "latar_ke": "fajar",
+      "latar_waktu": [
+        0,
+        0.9
+      ],
+      "durasi": 4.6,
+      "transisi": "pudar",
+      "narasi": "",
+      "elemen": [
+        {
+          "tipe": "teks",
+          "isi": "خمس ظلمات… *وخمسة سرج*",
+          "y": 470,
+          "ukuran": 70,
+          "kata": false,
+          "mulai": 0.3,
+          "jeda_kata": 0.1
+        },
+        {
+          "tipe": "daftar",
+          "y": 700,
+          "jarak": 160,
+          "ukuran": 56,
+          "mulai": 0.8,
+          "jeda": 0.38,
+          "baris": [
+            [
+              "حب الدنيا",
+              "التقوى"
+            ],
+            [
+              "الذنب",
+              "التوبة"
+            ],
+            [
+              "القبر",
+              "لا إله إلا الله"
+            ],
+            [
+              "الآخرة",
+              "العمل الصالح"
+            ],
+            [
+              "الصراط",
+              "اليقين"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "latar": "fajar",
+      "jeda": 2.0,
+      "transisi": "pudar",
+      "narasi": "فأَيُّ سِراجٍ يَنْقُصُكَ؟",
+      "elemen": [
+        {
+          "tipe": "teks",
+          "isi": "فأي سراج *ينقصك*؟",
+          "y": 540,
+          "ukuran": 100
+        },
+        {
+          "tipe": "garis",
+          "y": 1250
+        },
+        {
+          "tipe": "tokoh",
+          "x": 540,
+          "y": 1250,
+          "pose": "bawa",
+          "pose_ke": "angkat",
+          "pose_mulai": "k2",
+          "lentera": {
+            "nyala": 1
+          }
+        },
+        {
+          "tipe": "teks",
+          "isi": "اكتب جوابك في التعليقات",
+          "y": 1440,
+          "ukuran": 44,
+          "berat": 300,
+          "kata": false,
+          "mulai": "u",
+          "warna": "#8a7d68"
+        }
+      ]
+    }
+  ]
+}

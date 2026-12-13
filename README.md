@@ -62,5 +62,17 @@ Uji cepat:
 node skills/buat-konten/scripts/render.js skills/buat-konten/contoh/es-puter --cek
 ```
 
+## Skill kedua: `hikmah-minimalis` (konten Arab / Timur Tengah)
+
+Video pendek bergaya minimalis simbolik: teks Arab kinetik kanan-ke-kiri yang sinkron dengan narasi kata demi kata, stickman, lentera, dan ikon metafora. Cocok untuk maqalah kitab seperti *Nashaihul 'Ibad*.
+
+```bash
+node skills/hikmah-minimalis/scripts/render.js konten/zulumat-khams --cek        # lembar cek
+python3 skills/hikmah-minimalis/scripts/suara_elevenlabs.py konten/zulumat-khams  # narasi ElevenLabs
+node skills/hikmah-minimalis/scripts/render.js konten/zulumat-khams              # video final
+```
+
+Contoh: `konten/zulumat-khams/` («الظلمات خمس», ±51 dtk). Dokumentasi lengkap ada di `skills/hikmah-minimalis/SKILL.md`.
+
 ## Lisensi aset
-Font **Baloo 2** © Ek Type, SIL Open Font License 1.1. Semua grafik digambar secara prosedural oleh `engine.js`.
+Font **Baloo 2** © Ek Type, **Readex Pro** © The Readex Pro Project Authors, **Amiri** © The Amiri Project Authors, semuanya SIL Open Font License 1.1. Semua grafik digambar secara prosedural oleh `engine.js`.
