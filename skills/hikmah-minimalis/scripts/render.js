@@ -188,10 +188,12 @@ function buatAudio(tmp) {
   if (m && m.file && fs.existsSync(path.resolve(DIR, m.file))) {
     masukan.push('-stream_loop', '-1', '-i', path.resolve(DIR, m.file));
     const vol = m.volume ?? 0.12;
+    const fd = m.fade_akhir ?? 2.5;
+    const pud = `afade=t=in:d=${m.fade_awal ?? 0.8},afade=t=out:st=${Math.max(0, TOTAL - fd).toFixed(2)}:d=${fd}`;
     if (adaSuara && m.duck !== false) {
-      filter.push(`[${n}:a]volume=${vol * 2}[m0]`, `[0:a]asplit=2[n0][sc]`, `[m0][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[m1]`);
+      filter.push(`[${n}:a]volume=${vol * 2},${pud}[m0]`, `[0:a]asplit=2[n0][sc]`, `[m0][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[m1]`);
       label[0] = '[n0]'; label.push('[m1]');
-    } else { filter.push(`[${n}:a]volume=${vol}[m1]`); label.push('[m1]'); }
+    } else { filter.push(`[${n}:a]volume=${vol},${pud}[m1]`); label.push('[m1]'); }
     n++;
   }
   TL.forEach((it) => {

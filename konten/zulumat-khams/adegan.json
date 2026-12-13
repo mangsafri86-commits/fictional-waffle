@@ -9,6 +9,7 @@
   "fps": 30,
   "jeda": 0.55,
   "tanda_air": "",
+  "musik": { "file": "musik/latar.mp3", "volume": 0.2, "fade_akhir": 3 },
   "suara": {
     "voice_id": "R6nda3uM038xEEKi7GFl",
     "model": "eleven_multilingual_v2",
