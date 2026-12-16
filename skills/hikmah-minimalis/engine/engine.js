@@ -157,7 +157,7 @@ const POSE = {
   raih: { badan: 10, kepala: -28, tD: [145, 160], tB: [128, 140], kD: [6, 1], kB: [-14, -8] },
   pikul: { badan: 40, kepala: 22, tD: [22, 8], tB: [12, 2], kD: [26, -6], kB: [-6, -26] },
   berdoa: { badan: 0, kepala: -14, tD: [42, 150], tB: [36, 144], kD: [5, 1], kB: [-5, -1] },
-  duduk: { badan: 24, kepala: 22, tD: [58, 112], tB: [52, 106], kD: [124, 58], kB: [118, 52], duduk: 1 },
+  duduk: { badan: 16, kepala: 14, tD: [24, 40], tB: [18, 34], kD: [120, 60], kB: [112, 68], duduk: 1 },
   takut: { badan: -12, kepala: 14, tD: [-18, -6], tB: [-30, -18], kD: [12, 2], kB: [-16, -6] },
   jalan: { badan: 4, kepala: 2, tD: [10, 6], tB: [-8, -4], kD: [5, 1], kB: [-5, -1] },
   bisik: { badan: 16, kepala: 12, tD: [38, 168], tB: [-6, -2], kD: [5, 1], kB: [-5, -1] },
@@ -205,7 +205,7 @@ function tokoh(e, lt, t, bg) {
   const kaki = (k) => { const a = vec(k[0], PJ.paha), b = vec(k[1], PJ.betis); return [a, [a[0] + b[0], a[1] + b[1]]]; };
   const KD = kaki(ps.kD), KB = kaki(ps.kB);
   const tinggiBerdiri = Math.max(KD[1][1], KB[1][1]);
-  const pinggulY = lerp(-tinggiBerdiri, -14, ps.duduk || 0);
+  const pinggulY = lerp(-tinggiBerdiri, -Math.max(16, tinggiBerdiri), ps.duduk || 0);
   const garis = warna(e.warna, terangKah(bg) ? TEMA.tinta : TEMA.terang);
   const belakang = campur(garis, bg, 0.45);
   const tebal = e.tebal ?? 17;
@@ -524,7 +524,10 @@ function daftar(e, lt, t, bg, a) {
     X.fillText(terang, 270, y);
     X.restore();
     X.save(); X.globalAlpha = a * p;
-    if (e.ikon === 'permata') permata(540, y, 0.42, (e.warna_ikon || [])[i] || TEMA.aksen, 0, t + i, bg);
+    if (e.ikon === 'panah') {
+      X.save(); X.strokeStyle = campur(terangKah(bg) ? TEMA.tinta : TEMA.terang, bg, 0.4); X.lineWidth = 5; X.lineCap = 'round'; X.lineJoin = 'round';
+      X.beginPath(); X.moveTo(580, y); X.lineTo(500, y); X.moveTo(522, y - 18); X.lineTo(500, y); X.lineTo(522, y + 18); X.stroke(); X.restore();
+    } else if (e.ikon === 'permata') permata(540, y, 0.42, (e.warna_ikon || [])[i] || TEMA.aksen, 0, t + i, bg);
     else lentera(540, y - 36, 0.34, 1, t + i, terangKah(bg) ? TEMA.tinta : TEMA.terang, 0);
     X.restore();
   });
@@ -632,6 +635,132 @@ function kitab(e, lt, t, bg, a) {
   X.restore();
 }
 
+/* ---------------- matahari, bisikan, benda dunia vs akhirat ---------------- */
+function matahari(e, lt, t, bg, a) {
+  const x = nilai(e, 'x', lt, 540), y = nilai(e, 'y', lt, 1250), r = e.r ?? 110, cak = e.cakrawala ?? 1250;
+  X.save(); X.beginPath(); X.rect(0, 0, W, cak); X.clip();
+  X.globalCompositeOperation = terangKah(bg) ? 'source-over' : 'lighter';
+  cahaya(x, y, r * 6, warna(e.warna, TEMA.aksen), 0.6);
+  X.globalCompositeOperation = 'source-over';
+  X.fillStyle = campur(warna(e.warna, TEMA.aksen), '#fff3d6', 0.35);
+  X.beginPath(); X.arc(x, y, r, 0, Math.PI * 2); X.fill();
+  X.restore();
+}
+function bisikan(e, lt, t, bg, a) {
+  let x = nilai(e, 'x', lt, 700), y = nilai(e, 'y', lt, 900), sk = nilai(e, 'skala', lt, 1);
+  let pergi = 0;
+  if (e.pergi_mulai != null) pergi = EASE.masuk(klem((lt - e.pergi_mulai) / (e.pergi_durasi ?? 1.1)));
+  x += pergi * 520 * (e.arah_pergi ?? 1); y -= pergi * 160; sk *= 1 - pergi * 0.6;
+  X.save(); X.globalAlpha *= 1 - pergi; X.translate(x, y); X.scale(sk, sk);
+  const r = acak(5);
+  for (let i = 0; i < 9; i++) {
+    const ox = (r() - 0.5) * 150, oy = (r() - 0.5) * 110, rr = 40 + r() * 38, ph = r() * 6;
+    X.fillStyle = rgba('#03050a', 0.55);
+    X.beginPath(); X.arc(ox + Math.sin(t * 1.7 + ph) * 12, oy + Math.cos(t * 1.3 + ph) * 10, rr, 0, Math.PI * 2); X.fill();
+  }
+  // pusaran merah redup di tengah
+  X.strokeStyle = rgba(TEMA.merah, 0.55); X.lineWidth = 4; X.lineCap = 'round';
+  X.save(); X.rotate(t * 0.8); X.beginPath();
+  for (let q = 0; q < Math.PI * 6; q += 0.15) { const rr = (q / (Math.PI * 6)) * 46; const px = Math.cos(q) * rr, py = Math.sin(q) * rr; q === 0 ? X.moveTo(px, py) : X.lineTo(px, py); }
+  X.stroke(); X.restore();
+  // tanda tanya yang melayang keluar
+  if (e.tanya !== false) {
+    X.font = '700 64px Readex'; X.textAlign = 'center'; X.direction = 'rtl';
+    for (let i = 0; i < 3; i++) {
+      const f = ((t * 0.55 + i / 3) % 1);
+      X.fillStyle = rgba(TEMA.merah, 0.8 * Math.sin(f * Math.PI));
+      X.fillText('؟', (e.tanya_arah ?? -1) * (60 + f * 170) + Math.sin(t * 2 + i) * 14, -40 - f * 120);
+    }
+  }
+  X.restore();
+}
+function makanan(e, lt, t, bg, a) {
+  const x = e.x ?? 540, y = e.y ?? 900, sk = nilai(e, 'skala', lt, 1);
+  X.save(); X.translate(x, y); X.scale(sk, sk);
+  const r = acak(9);
+  for (let i = 0; i < 26; i++) {
+    const bar = Math.floor(Math.sqrt(i * 1.7)), ox = (r() - 0.5) * (230 - bar * 40), oy = -20 - bar * 34 - r() * 10;
+    X.fillStyle = campur(TEMA.emas, i % 3 ? '#e8c77a' : '#8a6a32', r() * 0.6);
+    X.beginPath(); X.arc(ox, oy, 26 + r() * 8, 0, Math.PI * 2); X.fill();
+  }
+  X.fillStyle = TEMA.terang; X.beginPath(); X.ellipse(0, 0, 200, 34, 0, 0, Math.PI * 2); X.fill();
+  X.fillStyle = campur(TEMA.terang, '#000000', 0.15); X.beginPath(); X.ellipse(0, 4, 150, 18, 0, 0, Math.PI * 2); X.fill();
+  // uap
+  X.strokeStyle = rgba(TEMA.terang, 0.35); X.lineWidth = 5; X.lineCap = 'round';
+  [-60, 0, 60].forEach((ox, i) => { X.beginPath(); for (let k = 0; k <= 20; k++) { const yy = -190 - k * 7, xx = ox + Math.sin(k * 0.5 + t * 3 + i) * 10; k ? X.lineTo(xx, yy) : X.moveTo(xx, yy); } X.stroke(); });
+  X.restore();
+}
+function jamPasir(e, lt, t, bg, a) {
+  const x = e.x ?? 540, y = e.y ?? 900, sk = nilai(e, 'skala', lt, 1);
+  const p = klem((lt - (e.mulai ?? 0)) / (e.durasi_pasir ?? 3));
+  const garis = terangKah(bg) ? TEMA.tinta : TEMA.terang;
+  X.save(); X.translate(x, y); X.scale(sk, sk);
+  X.lineWidth = 8; X.strokeStyle = garis; X.lineJoin = 'round'; X.lineCap = 'round';
+  // pasir atas (berkurang) & bawah (bertambah)
+  const atas = 1 - p * 0.85;
+  X.fillStyle = TEMA.emas;
+  X.beginPath(); X.moveTo(-90 * atas, -12 - 120 * atas + 2); X.lineTo(90 * atas, -12 - 120 * atas + 2); X.lineTo(0, -12); X.closePath(); X.fill();
+  const bawah = 0.15 + p * 0.85;
+  X.beginPath(); X.moveTo(-110, 130); X.lineTo(110, 130); X.lineTo(110 * (1 - bawah * 0.55), 130 - 70 * bawah); X.quadraticCurveTo(0, 130 - 110 * bawah, -110 * (1 - bawah * 0.55), 130 - 70 * bawah); X.closePath(); X.fill();
+  if (p < 1) { X.strokeStyle = TEMA.emas; X.lineWidth = 4; X.setLineDash([6, 8]); X.lineDashOffset = -t * 60; X.beginPath(); X.moveTo(0, -12); X.lineTo(0, 120); X.stroke(); X.setLineDash([]); }
+  // kaca
+  X.strokeStyle = garis; X.lineWidth = 8;
+  X.beginPath(); X.moveTo(-110, -140); X.lineTo(110, -140); X.lineTo(14, -12); X.lineTo(110, 130); X.lineTo(-110, 130); X.lineTo(-14, -12); X.closePath(); X.stroke();
+  X.lineWidth = 16; X.beginPath(); X.moveTo(-140, -150); X.lineTo(140, -150); X.moveTo(-140, 140); X.lineTo(140, 140); X.stroke();
+  X.restore();
+}
+function baju(e, lt, t, bg, a) {
+  const x = e.x ?? 540, y = e.y ?? 860, sk = nilai(e, 'skala', lt, 1), w = warna(e.warna, TEMA.emas);
+  const garis = terangKah(bg) ? TEMA.tinta : TEMA.terang;
+  X.save(); X.translate(x, y + Math.sin(t * 1.4) * 6); X.rotate(Math.sin(t * 1.1) * 0.03); X.scale(sk, sk);
+  X.strokeStyle = garis; X.lineWidth = 6; X.lineCap = 'round'; X.lineJoin = 'round';
+  // gantungan
+  X.beginPath(); X.moveTo(0, -200); X.quadraticCurveTo(18, -222, 0, -236); X.moveTo(0, -200); X.lineTo(-120, -150); X.lineTo(120, -150); X.closePath(); X.stroke();
+  // jubah
+  const g = X.createLinearGradient(-120, -150, 120, 200); g.addColorStop(0, campur(w, '#ffffff', 0.3)); g.addColorStop(1, campur(w, '#000000', 0.25));
+  X.fillStyle = g;
+  X.beginPath(); X.moveTo(-60, -158); X.lineTo(-150, -110); X.lineTo(-200, 40); X.lineTo(-150, 52); X.lineTo(-118, -30); X.lineTo(-130, 230); X.lineTo(130, 230); X.lineTo(118, -30); X.lineTo(150, 52); X.lineTo(200, 40); X.lineTo(150, -110); X.lineTo(60, -158); X.quadraticCurveTo(0, -120, -60, -158); X.closePath(); X.fill();
+  // bordir
+  X.strokeStyle = rgba('#fff4cf', 0.75); X.lineWidth = 4;
+  X.beginPath(); X.moveTo(-60, -158); X.quadraticCurveTo(0, -120, 60, -158); X.moveTo(0, -130); X.lineTo(0, 60); X.stroke();
+  for (let i = 0; i < 6; i++) { X.beginPath(); X.arc(0, -110 + i * 30, 5, 0, Math.PI * 2); X.fillStyle = '#fff4cf'; X.fill(); }
+  X.strokeStyle = rgba('#fff4cf', 0.5); X.beginPath(); X.moveTo(-130, 205); X.lineTo(130, 205); X.stroke();
+  if (!terangKah(bg)) { X.save(); X.globalCompositeOperation = 'lighter'; X.rotate(0.6); X.fillStyle = rgba('#ffffff', 0.9 * Math.max(0, Math.sin(t * 2.5)) ** 4); X.fillRect(-60, -60, 6, 40); X.fillRect(-77, -43, 40, 6); X.restore(); }
+  X.restore();
+}
+function kafan(e, lt, t, bg, a) {
+  const x = e.x ?? 540, y = e.y ?? 1000, sk = nilai(e, 'skala', lt, 1);
+  X.save(); X.translate(x, y); X.scale(sk, sk);
+  X.save(); if (!terangKah(bg)) X.globalCompositeOperation = 'lighter'; cahaya(0, 0, 380, '#ffffff', 0.18); X.restore();
+  X.fillStyle = '#efe9dc';
+  X.beginPath(); X.roundRect(-240, -62, 480, 124, 62); X.fill();
+  X.fillStyle = '#e0d8c6'; X.beginPath(); X.ellipse(-178, -6, 52, 50, 0, 0, Math.PI * 2); X.fill();
+  X.strokeStyle = '#b9ae96'; X.lineWidth = 6; X.lineCap = 'round';
+  [-120, 20, 160].forEach((ox) => { X.beginPath(); X.moveTo(ox, -60); X.quadraticCurveTo(ox + 10, 0, ox, 60); X.stroke(); });
+  [-240, 240].forEach((ox) => { X.beginPath(); X.moveTo(ox + (ox < 0 ? 14 : -14), -20); X.lineTo(ox + (ox < 0 ? -18 : 18), -40); X.moveTo(ox + (ox < 0 ? 14 : -14), 20); X.lineTo(ox + (ox < 0 ? -18 : 18), 40); X.stroke(); });
+  X.restore();
+}
+function rumah(e, lt, t, bg, a) {
+  const x = e.x ?? 540, y = e.y ?? 1250, sk = nilai(e, 'skala', lt, 1);
+  const w = campur(TEMA.terang, bg, 0.15);
+  X.save(); X.translate(x, y); X.scale(sk, sk);
+  X.fillStyle = w;
+  X.beginPath(); X.rect(-230, -260, 460, 260); X.fill();
+  X.beginPath(); X.moveTo(-110, -260); X.quadraticCurveTo(-110, -420, 0, -460); X.quadraticCurveTo(110, -420, 110, -260); X.closePath(); X.fill();
+  X.fillRect(-4, -500, 8, 44);
+  [-1, 1].forEach((s) => { X.fillRect(s * 270 - 26, -400, 52, 400); X.beginPath(); X.moveTo(s * 270 - 34, -400); X.lineTo(s * 270, -460); X.lineTo(s * 270 + 34, -400); X.closePath(); X.fill(); });
+  // jendela menyala
+  X.fillStyle = TEMA.aksen;
+  for (let r = 0; r < 2; r++) for (let c = 0; c < 4; c++) {
+    const wx = -180 + c * 105, wy = -220 + r * 100;
+    X.globalAlpha = a * (0.75 + 0.25 * Math.sin(t * 2 + r * 2 + c));
+    X.beginPath(); X.moveTo(wx, wy + 60); X.lineTo(wx, wy + 18); X.quadraticCurveTo(wx + 25, wy - 10, wx + 50, wy + 18); X.lineTo(wx + 50, wy + 60); X.closePath(); X.fill();
+  }
+  X.globalAlpha = a;
+  X.save(); X.globalCompositeOperation = terangKah(bg) ? 'source-over' : 'lighter'; cahaya(0, -160, 520, TEMA.aksen, 0.35); X.restore();
+  X.restore();
+}
+
 /* ---------------- adegan ---------------- */
 function alfaElemen(e, lt, dur) {
   const m = e.mulai ?? 0, d = e.masuk_durasi ?? 0.35;
@@ -672,6 +801,13 @@ function gambarAdegan(it, lt, t) {
       case 'permata': permata(nilai(e, 'x', lt, 540), nilai(e, 'y', lt, 860) + Math.sin(t * 1.5) * 8, nilai(e, 'skala', lt, 1.6), warna(e.warna, TEMA.aksen), nilaiPecah(e, lt), t, bg, 1); break;
       case 'deret_permata': deretPermata(e, lt, t, bg, a); break;
       case 'kitab': kitab(e, lt, t, bg, a); break;
+      case 'matahari': matahari(e, lt, t, bg, a); break;
+      case 'bisikan': bisikan(e, lt, t, bg, a); break;
+      case 'makanan': makanan(e, lt, t, bg, a); break;
+      case 'jam_pasir': jamPasir(e, lt, t, bg, a); break;
+      case 'baju': baju(e, lt, t, bg, a); break;
+      case 'kafan': kafan(e, lt, t, bg, a); break;
+      case 'rumah': rumah(e, lt, t, bg, a); break;
       case 'bola': bola(nilai(e, 'x', lt, 540), nilai(e, 'y', lt, 900), e.r ?? 64, nilai(e, 'putar', lt, 0), t); break;
       case 'cahaya': {
         const k = e.nyala_mulai != null ? nyalaNilai(e, lt) : (e.kuat ?? 1);

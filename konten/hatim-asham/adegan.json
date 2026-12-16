@@ -1,0 +1,555 @@
+{
+  "judul": "ما تأكل؟ ما تلبس؟ أين تسكن؟ — Tiga Pertanyaan Setan kepada Hatim al-Asham",
+  "slug": "hatim-asham",
+  "sumber": "Nashaihul Ibad (Syekh Nawawi al-Bantani), maqalah tiga perkara; juga diriwayatkan bersanad oleh as-Sulami dari Hatim al-Asham (w. 237 H)",
+  "ukuran": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "jeda": 0.6,
+  "tanda_air": "",
+  "musik": {
+    "file": "musik/latar.mp3",
+    "volume": 0.2,
+    "fade_akhir": 3
+  },
+  "suara": {
+    "voice_id": "R6nda3uM038xEEKi7GFl",
+    "model": "eleven_multilingual_v2",
+    "pengaturan": {
+      "stability": 0.55,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "speed": 0.9
+    }
+  },
+  "adegan": [
+    {
+      "id": "s01",
+      "latar": "malam",
+      "debu": true,
+      "durasi_min": 3.6,
+      "kamera": {
+        "zoom": [
+          1,
+          1.04
+        ]
+      },
+      "narasi": "قالَ حاتِمٌ الأَصَمُّ رَحِمَهُ اللهُ:",
+      "elemen": [
+        {
+          "tipe": "teks",
+          "isi": "نصائح العباد",
+          "y": 250,
+          "ukuran": 38,
+          "berat": 300,
+          "warna": "redup",
+          "kata": false
+        },
+        {
+          "tipe": "teks",
+          "isi": "قال *حاتم الأصم*",
+          "y": 520,
+          "ukuran": 104,
+          "dari_kata": 0
+        },
+        {
+          "tipe": "teks",
+          "isi": "رحمه الله",
+          "y": 640,
+          "ukuran": 46,
+          "berat": 300,
+          "warna": "redup",
+          "dari_kata": 3
+        },
+        {
+          "tipe": "matahari",
+          "x": 540,
+          "cakrawala": 1250,
+          "anim": {
+            "y": [
+              1380,
+              1290,
+              0,
+              4,
+              "keluar"
+            ]
+          }
+        },
+        {
+          "tipe": "garis",
+          "y": 1250
+        },
+        {
+          "tipe": "tokoh",
+          "x": 540,
+          "y": 1250,
+          "arah": -1,
+          "pose": "duduk"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "latar": "malam",
+      "debu": true,
+      "transisi": "pudar",
+      "jeda": 0.9,
+      "narasi": "ما مِنْ صَباحٍ إلّا والشَّيْطانُ يَقولُ لي:",
+      "elemen": [
+        {
+          "tipe": "teks",
+          "isi": "ما من *صباح*",
+          "y": 470,
+          "ukuran": 112,
+          "dari_kata": 0
+        },
+        {
+          "tipe": "teks",
+          "isi": "إلا _والشيطان_ يقول لي",
+          "y": 610,
+          "ukuran": 84,
+          "dari_kata": 3
+        },
+        {
+          "tipe": "matahari",
+          "x": 380,
+          "y": 1290,
+          "cakrawala": 1250
+        },
+        {
+          "tipe": "garis",
+          "y": 1250
+        },
+        {
+          "tipe": "tokoh",
+          "x": 790,
+          "y": 1250,
+          "arah": -1,
+          "pose": "duduk"
+        },
+        {
+          "tipe": "bisikan",
+          "x": 950,
+          "y": 980,
+          "skala": 0.9,
+          "mulai": "k4",
+          "masuk_durasi": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "latar": "malam",
+      "debu": true,
+      "transisi": "geser",
+      "jeda": 0.9,
+      "narasi": "ما تَأْكُلُ؟",
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 1,
+          "dari": 3
+        },
+        {
+          "tipe": "teks",
+          "isi": "ما _تأكل_؟",
+          "y": 480,
+          "ukuran": 124
+        },
+        {
+          "tipe": "makanan",
+          "x": 400,
+          "y": 900
+        },
+        {
+          "tipe": "garis",
+          "y": 1250
+        },
+        {
+          "tipe": "tokoh",
+          "x": 790,
+          "y": 1250,
+          "arah": -1,
+          "pose": "duduk"
+        },
+        {
+          "tipe": "bisikan",
+          "x": 950,
+          "y": 980,
+          "skala": 0.9
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "latar": "malam",
+      "debu": true,
+      "jeda": 1.4,
+      "narasi": "فأقولُ: آكُلُ المَوْتَ،",
+      "sfx": [
+        {
+          "file": "sfx/nyala.wav",
+          "t": "k2",
+          "volume": 0.35
+        }
+      ],
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 1,
+          "dari": 3
+        },
+        {
+          "tipe": "teks",
+          "isi": "فأقول: آكل *الموت*",
+          "y": 480,
+          "ukuran": 112
+        },
+        {
+          "tipe": "cahaya",
+          "x": 400,
+          "y": 900,
+          "r": 600,
+          "nyala_mulai": "k2",
+          "nyala": 0.35,
+          "warna": "#ffffff"
+        },
+        {
+          "tipe": "makanan",
+          "x": 400,
+          "y": 900,
+          "selesai": "k2"
+        },
+        {
+          "tipe": "jam_pasir",
+          "x": 400,
+          "y": 880,
+          "durasi_pasir": 2.6,
+          "mulai": "k2"
+        },
+        {
+          "tipe": "garis",
+          "y": 1250
+        },
+        {
+          "tipe": "tokoh",
+          "x": 790,
+          "y": 1250,
+          "arah": -1,
+          "pose": "duduk"
+        },
+        {
+          "tipe": "bisikan",
+          "x": 950,
+          "y": 980,
+          "skala": 0.9,
+          "pergi_mulai": "k2"
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "latar": "malam",
+      "debu": true,
+      "transisi": "geser",
+      "jeda": 0.9,
+      "narasi": "وما تَلْبَسُ؟",
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 2,
+          "dari": 3
+        },
+        {
+          "tipe": "teks",
+          "isi": "وما _تلبس_؟",
+          "y": 480,
+          "ukuran": 124
+        },
+        {
+          "tipe": "baju",
+          "x": 400,
+          "y": 860,
+          "skala": 0.95
+        },
+        {
+          "tipe": "garis",
+          "y": 1250
+        },
+        {
+          "tipe": "tokoh",
+          "x": 790,
+          "y": 1250,
+          "arah": -1,
+          "pose": "duduk"
+        },
+        {
+          "tipe": "bisikan",
+          "x": 950,
+          "y": 980,
+          "skala": 0.9
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "latar": "malam",
+      "debu": true,
+      "jeda": 1.4,
+      "narasi": "وأَلْبَسُ الكَفَنَ،",
+      "sfx": [
+        {
+          "file": "sfx/nyala.wav",
+          "t": "k1",
+          "volume": 0.35
+        }
+      ],
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 2,
+          "dari": 3
+        },
+        {
+          "tipe": "teks",
+          "isi": "وألبس *الكفن*",
+          "y": 480,
+          "ukuran": 112
+        },
+        {
+          "tipe": "cahaya",
+          "x": 400,
+          "y": 900,
+          "r": 600,
+          "nyala_mulai": "k1",
+          "nyala": 0.35,
+          "warna": "#ffffff"
+        },
+        {
+          "tipe": "baju",
+          "x": 400,
+          "y": 860,
+          "skala": 0.95,
+          "selesai": "k1"
+        },
+        {
+          "tipe": "kafan",
+          "x": 400,
+          "y": 1196,
+          "skala": 0.75,
+          "mulai": "k1"
+        },
+        {
+          "tipe": "garis",
+          "y": 1250
+        },
+        {
+          "tipe": "tokoh",
+          "x": 790,
+          "y": 1250,
+          "arah": -1,
+          "pose": "duduk"
+        },
+        {
+          "tipe": "bisikan",
+          "x": 950,
+          "y": 980,
+          "skala": 0.9,
+          "pergi_mulai": "k1"
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "latar": "malam",
+      "debu": true,
+      "transisi": "geser",
+      "jeda": 0.9,
+      "narasi": "وأيْنَ تَسْكُنُ؟",
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 3,
+          "dari": 3
+        },
+        {
+          "tipe": "teks",
+          "isi": "وأين _تسكن_؟",
+          "y": 480,
+          "ukuran": 124
+        },
+        {
+          "tipe": "rumah",
+          "x": 390,
+          "y": 1250,
+          "skala": 0.66
+        },
+        {
+          "tipe": "garis",
+          "y": 1250
+        },
+        {
+          "tipe": "tokoh",
+          "x": 790,
+          "y": 1250,
+          "arah": -1,
+          "pose": "duduk"
+        },
+        {
+          "tipe": "bisikan",
+          "x": 950,
+          "y": 980,
+          "skala": 0.9
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "latar": "malam",
+      "debu": true,
+      "jeda": 1.4,
+      "narasi": "وأَسْكُنُ القَبْرَ.",
+      "sfx": [
+        {
+          "file": "sfx/nyala.wav",
+          "t": "k1",
+          "volume": 0.35
+        }
+      ],
+      "elemen": [
+        {
+          "tipe": "penghitung",
+          "n": 3,
+          "dari": 3
+        },
+        {
+          "tipe": "teks",
+          "isi": "وأسكن *القبر*",
+          "y": 480,
+          "ukuran": 112
+        },
+        {
+          "tipe": "rumah",
+          "x": 390,
+          "y": 1250,
+          "skala": 0.66,
+          "selesai": "k1"
+        },
+        {
+          "tipe": "kubur",
+          "x": 400,
+          "y": 1250,
+          "lebar": 400,
+          "mulai": "k1"
+        },
+        {
+          "tipe": "tokoh",
+          "x": 790,
+          "y": 1250,
+          "arah": -1,
+          "pose": "duduk"
+        },
+        {
+          "tipe": "bisikan",
+          "x": 950,
+          "y": 980,
+          "skala": 0.9,
+          "pergi_mulai": "k1"
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "latar": "malam",
+      "debu": true,
+      "durasi": 4.8,
+      "transisi": "pudar",
+      "narasi": "",
+      "elemen": [
+        {
+          "tipe": "teks",
+          "isi": "ثلاثة أسئلة… *وثلاثة أجوبة*",
+          "y": 470,
+          "ukuran": 68,
+          "kata": false,
+          "mulai": 0.3,
+          "jeda_kata": 0.1
+        },
+        {
+          "tipe": "daftar",
+          "y": 760,
+          "jarak": 190,
+          "ukuran": 60,
+          "mulai": 0.8,
+          "jeda": 0.45,
+          "ikon": "panah",
+          "baris": [
+            [
+              "ما تأكل؟",
+              "آكل الموت"
+            ],
+            [
+              "ما تلبس؟",
+              "ألبس الكفن"
+            ],
+            [
+              "أين تسكن؟",
+              "أسكن القبر"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "latar": "malam",
+      "latar_ke": "fajar",
+      "latar_waktu": [
+        0,
+        1.2
+      ],
+      "jeda": 2.4,
+      "transisi": "pudar",
+      "narasi": "وأَنْتَ… بِماذا تُجيبُ كُلَّ صَباحٍ؟",
+      "elemen": [
+        {
+          "tipe": "teks",
+          "isi": "وأنت… بماذا *تجيب*\nكل صباح؟",
+          "y": 520,
+          "ukuran": 100
+        },
+        {
+          "tipe": "matahari",
+          "x": 540,
+          "y": 1150,
+          "cakrawala": 1250
+        },
+        {
+          "tipe": "garis",
+          "y": 1250
+        },
+        {
+          "tipe": "tokoh",
+          "x": 540,
+          "y": 1250,
+          "arah": -1,
+          "pose": "berdiri",
+          "pose_ke": "berdoa",
+          "pose_mulai": "k2"
+        },
+        {
+          "tipe": "teks",
+          "isi": "اكتب جوابك في التعليقات",
+          "y": 1440,
+          "ukuran": 44,
+          "berat": 300,
+          "kata": false,
+          "mulai": "u",
+          "warna": "#8a7d68"
+        }
+      ]
+    }
+  ]
+}
